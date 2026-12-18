@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 235" fill="none">
+  <defs>
+    <linearGradient id="stone" x1="70" y1="230" x2="504" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#9d8154" stop-opacity="0"/><stop offset=".41" stop-color="#c8a269" stop-opacity=".45"/><stop offset=".77" stop-color="#f0c47b" stop-opacity=".85"/><stop offset="1" stop-color="#e8b56f" stop-opacity=".28"/></linearGradient>
+    <linearGradient id="glass" x1="343" y1="30" x2="343" y2="243" gradientUnits="userSpaceOnUse"><stop stop-color="#e8b56f" stop-opacity=".13"/><stop offset="1" stop-color="#283e64" stop-opacity=".04"/></linearGradient>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0v23" stroke="#ddb781" stroke-opacity=".10"/></pattern>
+  </defs>
+  <path d="M139 0h431v235H139z" fill="url(#grid)" opacity=".48"/>
+  <g stroke="url(#stone)" stroke-width="1" stroke-linejoin="round">
+    <path d="M19 228h551M93 217h477M174 206h396M182 229V166l25-23v-11l32-29 30 28m199 1v-13l23-24 39 37v11l25 24v62M151 228v-49l32-30m371 4 14 14v61M207 230v-64l32-30 30 30m199 64v-64l23-30 39 37v57M239 134v95m252-95v95"/>
+    <path d="M263 235v-97c0-50 32-91 91-124 59 33 92 74 92 124v97z" fill="url(#glass)"/>
+    <path d="M250 235v-95c0-56 39-103 104-138 66 35 105 82 105 138v95M275 235v-94c0-44 30-82 79-111 50 29 80 67 80 111v94M286 235v-91c0-38 25-74 68-99 43 25 69 61 69 99v91"/>
+    <path d="M354 45v190M286 144h137M286 180h137M286 205h137M309 235v-79c0-21 17-42 45-61 28 19 45 40 45 61v79M331 235v-66c0-14 8-26 23-37 15 11 23 23 23 37v66"/>
+    <circle cx="354" cy="89" r="24"/>
+    <circle cx="354" cy="89" r="16"/>
+    <path d="M354 73c12 9 12 23 0 32-12-9-12-23 0-32Zm-16 16c9-12 23-12 32 0-9 12-23 12-32 0ZM345 54l-38 54m56-54 39 54"/>
+    <path d="M216 235v-45c0-13 8-23 23-32 14 9 23 19 23 32v45m208 0v-45c0-13 8-23 22-32 15 9 24 19 24 32v45"/>
+    <path d="M167 116h43m311-37h42M188 95v42m353-78v41M135 172h16m-8-8v16M497 38h14m-7-7v14M298 25h12m-6-6v12M450 57h10m-5-5v10"/>
+  </g>
+  <g fill="#f0c47b"><circle cx="215" cy="69" r="1.5" opacity=".6"/><circle cx="113" cy="134" r="1.4" opacity=".45"/><circle cx="554" cy="119" r="1.3" opacity=".55"/><circle cx="474" cy="84" r="1.8" opacity=".55"/><circle cx="418" cy="24" r="1.3" opacity=".65"/><circle cx="236" cy="116" r="1.4" opacity=".7"/></g>
+</svg>
